@@ -1,148 +1,158 @@
-Hi, I'm Saaiprasath S. 👋
-<h3 align="center">AI & Data Science Student | Software Developer | AI Enthusiast</h3>
+# Hi, I'm Saaiprasath S. 👋
+
+<h3 align="center">AI & Data Science Student | Software Developer | Data Science Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Data+Science+%7C+Machine+Learning;Java+%7C+Python+%7C+Full+Stack;Solving+Problems+with+Code" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Data+Science+%7C+Machine+Learning;Java+%7C+Python+%7C+Full+Stack;Building+Intelligent+Systems;Learning+and+Building+Every+Day"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/SAAIPRASATHS">
-    <img src="https://img.shields.io/badge/GitHub-SAAIPRASATHS-181717?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-  </a>
+  <a href="https://www.linkedin.com/in/saaiprasath-s-9082902ba/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/></a>
+  <a href="mailto:sssaaiprasath@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/></a>
+  <a href="https://github.com/SAAIPRASATHS"><img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/></a>
 </p>
-
-👨‍💻 About Me
-- 🎓 B.Tech Artificial Intelligence and Data Science
-- 🏫 Sri Eshwar College of Engineering
-- 📅 2024–2028
-- 💡 Interested in Data Science, AI Engineering and Software Development
-- 💻 Practicing Data Structures and Algorithms using Java
-- 🚀 Building real-world AI and full-stack applications
-- 🌱 Exploring Machine Learning, Generative AI, Backend Development and Cloud Computing
-
-🛠️ Technical Skills
-Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,ts" />
-</p>
-
-AI & Data Science
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" />
-</p>
-
-Frontend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,vite,html,css,tailwind" />
-</p>
-
-Backend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,spring" />
-</p>
-
-Database & Cloud
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,aws,docker" />
-</p>
-
-Developer Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux" />
-</p>
-## 🚀 Featured Projects
-
-### 🔥 1. ThermoGuard – Industrial Thermal Anomaly Monitoring
-An intelligent geospatial monitoring system that classifies satellite thermal anomalies and identifies potential industrial fire risks.
-
-- NASA FIRMS/VIIRS satellite hotspot analysis
-- Industrial facility proximity analysis
-- Fire persistence clustering and FRP analysis
-- Machine learning-based anomaly classification
-- Interactive geospatial monitoring dashboard
-
-**Tech Stack:** Python, Random Forest, LightGBM, Google Earth Engine, NASA FIRMS, React, Vite, MapLibre, CesiumJS
-
-### 🤖 2. InsightForge AI – Autonomous Data Science Platform
-An AI-powered analytics platform that automates the end-to-end data science workflow and generates actionable business insights.
-
-- Automated data profiling and EDA
-- Anomaly detection and forecasting
-- Automated machine learning (AutoML)
-- Explainable AI using SHAP
-- Interactive dashboards and AI-generated recommendations
-
-**Tech Stack:** Python, FastAPI, React, Pandas, NumPy, Scikit-learn, LangChain, LLMs
-
-### 💻 3. KPI Laptop Monitoring System
-A system designed to monitor laptop performance and security indicators for proactive system management.
-
-- CPU usage monitoring
-- Memory utilization tracking
-- Disk health monitoring
-- Security compliance monitoring
-- Performance issue identification
-
-**Focus:** System Monitoring, Performance Analytics, Python
-
-### 🌉 4. CivicBridge – Civic Engagement Platform
-A project focused on civic-oriented digital solutions and connecting technology with community needs.
-
-**Focus:** Full-Stack Development, Digital Solutions
-
-### ♿ 5. Access360 – Accessibility Platform
-An accessibility-focused application designed to improve digital accessibility through technology.
-
-- Accessibility-focused application development
-- Full-stack implementation
-
-**Repository:** [View Access360](https://github.com/SAAIPRASATHS/Access360)
-
-### 🌍 6. Disaster Preparedness Dashboard
-A dashboard developed to support disaster preparedness through accessible information and visualization.
-
-- Disaster preparedness information
-- Emergency-related data visualization
-- Rapid dashboard prototyping
-
-**Achievement:** Top 10 in the event
 
 ---
 
-## 🎯 Current Technical Focus
+## 👨‍💻 About Me
 
-- Data Structures and Algorithms using Java
-- Data Science and Machine Learning
-- Generative AI and AI Agents
-- Backend and Full-Stack Development
-- Cloud Computing and System Design
-- 🧠 Coding Profiles
+- 🎓 B.Tech Artificial Intelligence and Data Science
+- 🏫 Sri Eshwar College of Engineering
+- 📅 Batch: 2024–2028
+- 💡 Interested in Data Science, Machine Learning and AI Engineering
+- 💻 Practicing Data Structures and Algorithms using Java
+- 🚀 Building real-world AI and full-stack applications
+- 🌱 Exploring Generative AI, Backend Development and Cloud Computing
 
-GitHub
+---
 
-LeetCode
+## 🛠️ Technical Skills
 
-🤝 Connect With Me
+**Programming Languages**
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,ts"/>
+</p>
+
+**AI & Data Science**
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch"/>
+</p>
+
+**Frontend Development**
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,vite,html,css,tailwind"/>
+</p>
+
+**Backend Development**
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,spring"/>
+</p>
+
+**Database & Cloud**
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,aws,docker"/>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 🔥 1. ThermoGuard – Industrial Thermal Anomaly Monitoring
+- Satellite hotspot monitoring using NASA FIRMS/VIIRS
+- Industrial facility proximity analysis
+- Fire Radiative Power analysis
+- Hotspot persistence and risk assessment
+- Geospatial monitoring dashboard
+
+**Technologies:** Python, Google Earth Engine, NASA FIRMS, OSM, WRI, React
+
+### 🧠 2. InsightForge – Amazon Entity Matching
+- Product entity matching and record linkage
+- Data preparation and matching workflows
+- Entity resolution experimentation
+- Amazon SageMaker-based implementation
+
+**Focus:** Python, Data Science, Machine Learning, Amazon SageMaker
+
+### 💻 3. KPI Laptop
+A laptop KPI-focused project involving performance indicators and data analysis.
+
+### 🌉 4. CivicBridge
+A civic technology project focused on developing digital solutions for community needs.
+
+### ♿ 5. Access360
+An accessibility-focused full-stack application designed to improve digital accessibility.
+
+**Repository:** [Access360](https://github.com/SAAIPRASATHS/Access360)
+
+### 🌍 6. Disaster Preparedness Dashboard
+- Disaster preparedness information
+- Emergency-related data visualization
+- Interactive dashboard development
+
+**Achievement:** Top 10 in the event.
+
+---
+
+## 💻 Coding Profiles
 
 <p align="center">
-  <a href="https://github.com/SAAIPRASATHS">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+<a href="https://leetcode.com/u/SaaiprasathS/">
+<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<a href="https://www.codechef.com/users/ssaaiprasath33">
+<img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef"/>
+</a>
+
+<a href="https://www.hackerrank.com/profile/ssaaiprasath33">
+<img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank"/>
+</a>
+</p>
+
+**Currently practicing:** Java, Arrays, Strings, HashMaps, Linked Lists, Binary Search and Problem Solving.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=SAAIPRASATHS&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SAAIPRASATHS&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-  <i>"Consistency is the key to mastering technology."</i>
+<img width="75%" src="https://streak-stats.demolab.com?user=SAAIPRASATHS&theme=tokyonight&hide_border=true"/>
 </p>
 
+---
+
+## 📈 Contribution Activity
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SAAIPRASATHS&label=Profile%20Views&color=0e75b6&style=flat" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SAAIPRASATHS&theme=tokyo-night&hide_border=true"/>
 </p>
+
+---
+
+## 🤝 Connect With Me
+
+- **LinkedIn:** [Saaiprasath S.](https://www.linkedin.com/in/saaiprasath-s-9082902ba/)
+- **Email:** [sssaaiprasath@gmail.com](mailto:sssaaiprasath@gmail.com)
+- **GitHub:** [SAAIPRASATHS](https://github.com/SAAIPRASATHS)
+- **LeetCode:** [SaaiprasathS](https://leetcode.com/u/SaaiprasathS/)
+- **CodeChef:** [ssaaiprasath33](https://www.codechef.com/users/ssaaiprasath33)
+- **HackerRank:** [ssaaiprasath33](https://www.hackerrank.com/profile/ssaaiprasath33)
+
+---
+
+<p align="center">
+<b>Building • Learning • Innovating</b>
+</p>
+
+<p align="center">Thanks for visiting my GitHub profile! ⭐</p>
