@@ -119,27 +119,6 @@ An accessibility-focused full-stack application designed to improve digital acce
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=SAAIPRASATHS&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SAAIPRASATHS&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-<img width="75%" src="https://streak-stats.demolab.com?user=SAAIPRASATHS&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SAAIPRASATHS&theme=tokyo-night&hide_border=true"/>
-</p>
-
----
-
 ## 🤝 Connect With Me
 
 - **LinkedIn:** [Saaiprasath S.](https://www.linkedin.com/in/saaiprasath-s-9082902ba/)
