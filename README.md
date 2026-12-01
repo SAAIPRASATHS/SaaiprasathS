@@ -1,4 +1,4 @@
-# Hi, I'm Saaiprasath S. 👋
+# Hi, I'm Saaiprasath S. 
 
 <h3 align="center">AI & Data Science Student | Software Developer | Data Science Enthusiast</h3>
 
