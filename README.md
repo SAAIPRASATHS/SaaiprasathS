@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <em>Building systems that turn complex data into practical, intelligent software.</em>
+  <em>Building systems that turn complex data into practical, intelligent software</em>
 </p>
 
 <p align="center">
